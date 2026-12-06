@@ -1,8 +1,8 @@
 class QuaticoBb < Formula
   desc "Bitbucket Cloud CLI — gh-style wrapper around the REST API v2"
   homepage "https://github.com/quatico-solutions/agent-skills"
-  url "https://raw.githubusercontent.com/quatico-solutions/agent-skills/working-with-bitbucket-api@1.15.3/cli/bb"
-  sha256 "9fef77cd68d1cd6ab26532368513248e30c59be9ec7593a5648b0953ea4407e9"
+  url "https://raw.githubusercontent.com/quatico-solutions/agent-skills/working-with-bitbucket-api@1.16.0/cli/bb"
+  sha256 "9abdf66e0af6fb16aacfb2824def17aeb58c02d2d1ab6e4c726a7e3f802aaac6"
   license "MIT"
 
   depends_on "jq"
